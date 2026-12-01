@@ -24,6 +24,7 @@
         },
         "links_L4R9qx": {
           "type": "links",
+          "disabled": true,
           "settings": {
             "menu": "footer",
             "show_menu_title": false,
