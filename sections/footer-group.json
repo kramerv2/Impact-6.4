@@ -18,7 +18,7 @@
           "type": "text",
           "settings": {
             "title": "",
-            "content": "<p><strong>Montag bis Freitag: 09:00–17:00 Uhr</strong><br/><strong>Samstag und Sonntag: 12:00–16:00 Uhr</strong></p><p>Bei <strong>Greta & Klara</strong> sind wir jeden Tag gerne für Sie da. Haben Sie Fragen oder benötigen Sie Unterstützung? Zögern Sie nicht, uns zu kontaktieren. Unser Team hilft Ihnen jederzeit gerne weiter.</p><p>📧 contact@gretaundklara.com<br/>📍 Wien, Österreich</p>",
+            "content": "<p>Montag bis Freitag: 09:00-17:00 Uhr<br/>Samstag und Sonntag: 12:00-16:00 Uhr</p><p>Bei Elvera sind wir jeden Tag gerne für Sie da. Haben Sie Fragen oder benötigen Sie Unterstützung? Zögern Sie nicht, uns zu kontaktieren. Unser Team hilft Ihnen jederzeit gerne weiter.</p><p>📧 <a href=\"mailto:contact@boutiqueelvera.ch\">contact@boutiqueelvera.ch</a><br/>📍 Zürich, Schweiz</p>",
             "enable_follow_on_shop": false
           }
         },
