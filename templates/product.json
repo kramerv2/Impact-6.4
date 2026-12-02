@@ -40,7 +40,7 @@
         "liquid_yqcjTM": {
           "type": "liquid",
           "settings": {
-            "liquid": "<div class=\"np-rating\"><div class=\"np-stars\">★★★★★</div><span class=\"np-founded\">Gegründet 1999 in Wien</span></div><style>.np-rating{display:flex;align-items:center;gap:6px;margin:8px 0 0}.np-stars{color:#c5a059;font-size:15px;letter-spacing:1px;line-height:1}.np-founded{font-size:12px;color:#78716c;font-weight:500;text-decoration:underline}</style>"
+            "liquid": "<div class=\"np-rating\"><div class=\"np-stars\">★★★★★</div><span class=\"np-founded\">Gegründet 1999 in Zürich</span></div><style>.np-rating{display:flex;align-items:center;gap:6px;margin:8px 0 0}.np-stars{color:#c5a059;font-size:15px;letter-spacing:1px;line-height:1}.np-founded{font-size:12px;color:#78716c;font-weight:500;text-decoration:underline}</style>"
           }
         },
         "liquid_L8tDnq": {
