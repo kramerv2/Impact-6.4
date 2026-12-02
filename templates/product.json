@@ -231,6 +231,19 @@
         "text_color": ""
       }
     },
+    "custom_html_wHjCMG": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "html": "<style>\n  .cm-ti {\n    padding: 10px 24px 58px;\n    background: #fafafa;\n  }\n  .cm-ti__inner {\n    max-width: 1200px;\n    margin: 0 auto;\n    display: flex;\n    justify-content: center;\n    align-items: stretch;\n  }\n  .cm-ti__item {\n    flex: 1;\n    text-align: center;\n    padding: 0 54px;\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    justify-content: flex-start;\n  }\n  .cm-ti__img {\n    width: 64px;\n    height: 64px;\n    min-width: 64px;\n    margin: 0 auto;\n    border-radius: 50%;\n    border: 1px solid #e7e5e4;\n    background: #faf9f7;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    overflow: hidden;\n  }\n  .cm-ti__img img {\n    width: 100%;\n    height: 100%;\n    object-fit: contain;\n    display: block;\n    padding: 13px;\n    box-sizing: border-box;\n  }\n  .cm-ti__h {\n     margin-top: 15px !important;\n    font-size: 12px;\n    font-weight: 700 !important;\n    letter-spacing: 0.05em;\n    text-transform: uppercase;\n    font-family: 'Montserrat', serif;\n    margin-bottom: 12px !important;\n    line-height: 1.35;\n  }\n  .cm-ti__d {\n    font-family: 'Montserrat', sans-serif;\n    font-size: 12px;\n    line-height: 1.55;\n    font-weight: 400;\n    color: #8c817c;\n    margin: 0 auto;\n    max-width: 245px;\n  }\n  .cm-ti__div {\n    width: 1px;\n    background: #e7e5e4;\n    flex-shrink: 0;\n    align-self: stretch;\n    margin: 2px 0;\n  }\n  /* TABLET */\n  @media screen and (max-width: 900px) {\n    .cm-ti__item {\n      padding: 0 28px;\n    }\n  }\n  /* MOBILE */\n  @media screen and (max-width: 640px) {\n    .cm-ti {\n      padding: 42px 20px;\n    }\n    .cm-ti__inner {\n      flex-direction: column;\n      align-items: center;\n      gap: 28px;\n    }\n    .cm-ti__item {\n      width: 100%;\n      max-width: 320px;\n      padding: 0;\n    }\n    .cm-ti__div {\n      width: 60px;\n      height: 1px;\n      min-height: 0;\n      align-self: center;\n      margin: 0;\n    }\n    .cm-ti__d {\n      max-width: 270px;\n    }\n  }\n</style>\n<div class=\"cm-ti\">\n  <div class=\"cm-ti__inner\">\n    <!-- GRATIS LEVERING -->\n    <div class=\"cm-ti__item\">\n      <div class=\"cm-ti__img\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0987/4905/5309/files/Dao_logo_red_CMYK_svg.webp?v=1786726692\" alt=\"Gratis levering med DAO\" loading=\"lazy\" width=\"64\" height=\"64\">\n      </div>\n      <h5 class=\"cm-ti__h\">\n        Gratis levering med DAO\n      </h5>\n      <p class=\"cm-ti__d\">\n        Vi sender din ordre sikkert og hurtigt med DAO. Gratis levering på alle ordrer.\n      </p>\n    </div>\n    <div class=\"cm-ti__div\"></div>\n    <!-- SIKKER BETALING -->\n    <div class=\"cm-ti__item\">\n      <div class=\"cm-ti__img\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0987/4905/5309/files/2.avif?v=1786721901\" alt=\"Sikker betaling\" loading=\"lazy\" width=\"64\" height=\"64\">\n      </div>\n      <h5 class=\"cm-ti__h\">\n        Sikker betaling\n      </h5>\n      <p class=\"cm-ti__d\">\n        Din betaling er beskyttet med moderne sikkerhed, så du kan handle trygt og sikkert.\n      </p>\n    </div>\n    <div class=\"cm-ti__div\"></div>\n    <!-- 30 DAGES GARANTI -->\n    <div class=\"cm-ti__item\">\n      <div class=\"cm-ti__img\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0987/4905/5309/files/1.avif?v=1786721901\" alt=\"30 dages pengene-tilbage-garanti\" loading=\"lazy\" width=\"64\" height=\"64\">\n      </div>\n      <h5 class=\"cm-ti__h\">\n        30 dages pengene-tilbage-garanti\n      </h5>\n      <p class=\"cm-ti__d\">\n        Shop trygt. Du kan returnere eller ombytte din ordre inden for 30 dage, hvis den ikke passer dig.\n      </p>\n    </div>\n  </div>\n</div>",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
     "related_products_VLHTa6": {
       "type": "related-products",
       "name": "Related products",
@@ -252,6 +265,137 @@
         "heading_gradient": "",
         "product_card_background": "",
         "product_card_text_color": ""
+      }
+    },
+    "26_WXUTpa": {
+      "type": "26",
+      "blocks": {
+        "heading_DyyxGY": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Har du spørgsmål?</p>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 48,
+            "heading_size_mobile": 30,
+            "heading_height": 130,
+            "heading_mt": 0,
+            "heading_mt_mobile": 0,
+            "heading_align": "left",
+            "heading_align_mobile": "center",
+            "heading_color": "#1a1a1a"
+          }
+        },
+        "text_c6Wg6M": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Se først vores ofte stillede spørgsmål!</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 18,
+            "text_size_mobile": 16,
+            "text_height": 130,
+            "text_mt": 20,
+            "text_mt_mobile": 20,
+            "text_align": "left",
+            "text_align_mobile": "center",
+            "text_color": "#757575"
+          }
+        },
+        "item_bFRebM": {
+          "type": "item",
+          "settings": {
+            "question": "Hvor lang tid tager leveringen af min bestilling?",
+            "answer": "<p>Butik Grethe forpligter sig til at afsende alle ordrer inden for 24–48 timer efter købsbekræftelse. Efter afsendelse leveres ordren som regel inden for <strong>6–9 hverdage</strong> (afhængigt af leveringsdestination).</p>"
+          }
+        },
+        "item_3x36Jp": {
+          "type": "item",
+          "settings": {
+            "question": "Hvordan kan jeg spore min bestilling?",
+            "answer": "<p>Når din ordre er afsendt, modtager du en e-mail med et sporingsnummer. Med dette nummer kan du til enhver tid følge status på din ordre via vores hjemmeside under <strong>“SPOR DIN ORDRE”</strong>.</p>"
+          }
+        },
+        "item_UR4eEH": {
+          "type": "item",
+          "settings": {
+            "question": "Kan jeg annullere eller ændre min bestilling?",
+            "answer": "<p>Annullering eller ændring er mulig samme dag indtil kl. <strong>23:59</strong>. Kontakt venligst vores kundeservice via e-mail på <strong>contact@butikgrethe.dk</strong>. Efter denne frist kan vi desværre ikke garantere annullering eller ændring af din bestilling.</p>"
+          }
+        },
+        "item_6BDYPJ": {
+          "type": "item",
+          "settings": {
+            "question": "Hvilke returvilkår gælder hos os?",
+            "answer": "<p>Uønskede varer kan returneres inden for <strong>30 dage</strong> efter modtagelse for fuld refusion eller ombytning. Varerne skal være ubrugte og i original emballage. Returomkostningerne afholdes af kunden. For yderligere information anbefaler vi, at du læser vores returpolitik.</p>"
+          }
+        },
+        "item_x6MCeD": {
+          "type": "item",
+          "settings": {
+            "question": "Hvad skal jeg gøre, hvis min bestilling ankommer beskadiget eller defekt?",
+            "answer": "<p>Hvis din bestilling ankommer beskadiget eller med fejl, bedes du kontakte os hurtigst muligt. Vi sørger for en <strong>gratis erstatningslevering</strong> og håndterer resten for dig.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DyyxGY",
+        "text_c6Wg6M",
+        "item_bFRebM",
+        "item_3x36Jp",
+        "item_UR4eEH",
+        "item_6BDYPJ",
+        "item_x6MCeD"
+      ],
+      "name": "SS - FAQ #9",
+      "settings": {
+        "body_gap": 30,
+        "body_gap_mobile": 20,
+        "body_radius": 40,
+        "faq_position": "bottom",
+        "faq_position_mobile": "bottom",
+        "item_padding_vertical": 20,
+        "item_padding_vertical_mobile": 20,
+        "item_padding_horizontal": 20,
+        "item_padding_horizontal_mobile": 20,
+        "item_mt": 10,
+        "item_radius": 10,
+        "item_border_thickness": 0,
+        "item_shadow": true,
+        "question_custom": true,
+        "question_font": "inter_n5",
+        "question_size": 18,
+        "question_size_mobile": 14,
+        "question_height": 130,
+        "arrow_size": 24,
+        "arrow_size_mobile": 24,
+        "arrow_border_thickness": 0,
+        "answer_custom": false,
+        "answer_font": "inter_n4",
+        "answer_size": 16,
+        "answer_size_mobile": 12,
+        "answer_height": 170,
+        "answer_padding_top": 16,
+        "item_bg_color": "#ffffff",
+        "item_border_color": "#000000",
+        "question_color": "#1a1a1a",
+        "arrow_color": "#757575",
+        "arrow_border_color": "#6c584c",
+        "answer_color": "#757575",
+        "background_color": "#FFFFFF",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "margin_top": 16,
+        "margin_bottom": 16,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_horizontal": 6,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0
       }
     },
     "testimonials_keBKgy": {
@@ -717,137 +861,6 @@
         "background_gradient": ""
       }
     },
-    "26_MGGWhC": {
-      "type": "26",
-      "blocks": {
-        "heading_KCXDaQ": {
-          "type": "heading",
-          "settings": {
-            "heading": "<h4>Har du spørgsmål?</h4>",
-            "heading_custom": false,
-            "heading_font": "inter_n4",
-            "heading_size": 48,
-            "heading_size_mobile": 30,
-            "heading_height": 130,
-            "heading_mt": 0,
-            "heading_mt_mobile": 0,
-            "heading_align": "left",
-            "heading_align_mobile": "center",
-            "heading_color": "#000000"
-          }
-        },
-        "text_dtydkV": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Se først vores ofte stillede spørgsmål!</p>",
-            "text_custom": false,
-            "text_font": "josefin_sans_n4",
-            "text_size": 18,
-            "text_size_mobile": 16,
-            "text_height": 130,
-            "text_mt": 20,
-            "text_mt_mobile": 20,
-            "text_align": "left",
-            "text_align_mobile": "center",
-            "text_color": "#757575"
-          }
-        },
-        "item_yaYq44": {
-          "type": "item",
-          "settings": {
-            "question": "Hvor lang tid tager leveringen af min bestilling?",
-            "answer": "<p>Valdrin forpligter sig til at afsende alle ordrer inden for 24–48 timer efter købsbekræftelse. Efter afsendelse leveres ordren som regel inden for <strong>6–9 hverdage</strong> (afhængigt af leveringsdestination).</p>"
-          }
-        },
-        "item_4qi3qN": {
-          "type": "item",
-          "settings": {
-            "question": "Hvordan kan jeg spore min bestilling?",
-            "answer": "<p>Når din ordre er afsendt, modtager du en e-mail med et sporingsnummer. Med dette nummer kan du til enhver tid følge status på din ordre via vores hjemmeside under <strong>“SPOR DIN ORDRE”</strong>.</p>"
-          }
-        },
-        "item_MRapVA": {
-          "type": "item",
-          "settings": {
-            "question": "Kan jeg annullere eller ændre min bestilling?",
-            "answer": "<p>Annullering eller ændring er mulig samme dag indtil kl. <strong>23:59</strong>. Kontakt venligst vores kundeservice via e-mail på <a><strong>contact@elvaognomi.dk</strong></a>. Efter denne frist kan vi desværre ikke garantere annullering eller ændring af din bestilling.</p>"
-          }
-        },
-        "item_MLD3Y6": {
-          "type": "item",
-          "settings": {
-            "question": "Hvilke returvilkår gælder hos os?",
-            "answer": "<p>Uønskede varer kan returneres inden for <strong>30 dage</strong> efter modtagelse for fuld refusion eller ombytning. Varerne skal være ubrugte og i original emballage. Returomkostningerne afholdes af kunden. For yderligere information anbefaler vi, at du læser vores returpolitik.</p>"
-          }
-        },
-        "item_QLmzy9": {
-          "type": "item",
-          "settings": {
-            "question": "Hvad skal jeg gøre, hvis min bestilling ankommer beskadiget eller defekt?",
-            "answer": "<p>Hvis din bestilling ankommer beskadiget eller med fejl, bedes du kontakte os hurtigst muligt. Vi sørger for en <strong>gratis erstatningslevering</strong> og håndterer resten for dig.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "heading_KCXDaQ",
-        "text_dtydkV",
-        "item_yaYq44",
-        "item_4qi3qN",
-        "item_MRapVA",
-        "item_MLD3Y6",
-        "item_QLmzy9"
-      ],
-      "name": "SS - FAQ #9",
-      "settings": {
-        "body_gap": 30,
-        "body_gap_mobile": 20,
-        "body_radius": 40,
-        "faq_position": "bottom",
-        "faq_position_mobile": "bottom",
-        "item_padding_vertical": 20,
-        "item_padding_vertical_mobile": 20,
-        "item_padding_horizontal": 20,
-        "item_padding_horizontal_mobile": 20,
-        "item_mt": 10,
-        "item_radius": 10,
-        "item_border_thickness": 0,
-        "item_shadow": true,
-        "question_custom": true,
-        "question_font": "inter_n5",
-        "question_size": 18,
-        "question_size_mobile": 14,
-        "question_height": 130,
-        "arrow_size": 24,
-        "arrow_size_mobile": 24,
-        "arrow_border_thickness": 0,
-        "answer_custom": false,
-        "answer_font": "josefin_sans_n4",
-        "answer_size": 16,
-        "answer_size_mobile": 12,
-        "answer_height": 170,
-        "answer_padding_top": 16,
-        "item_bg_color": "#ffffff",
-        "item_border_color": "#000000",
-        "question_color": "#000000",
-        "arrow_color": "#757575",
-        "arrow_border_color": "#6c584c",
-        "answer_color": "#757575",
-        "background_color": "#f0f3f4",
-        "background_gradient": "",
-        "border_color": "#000000",
-        "margin_top": 16,
-        "margin_bottom": 16,
-        "margin_horizontal": 4,
-        "margin_horizontal_mobile": 1.5,
-        "padding_top": 60,
-        "padding_bottom": 60,
-        "padding_horizontal": 6,
-        "padding_horizontal_mobile": 1.5,
-        "full_width": true,
-        "content_width": 120,
-        "border_thickness": 0
-      }
-    },
     "text_with_icons_dwBAcW": {
       "type": "text-with-icons",
       "blocks": {
@@ -896,6 +909,7 @@
         "item_FNJycx",
         "item_mP3UCd"
       ],
+      "disabled": true,
       "name": "Text with icons",
       "settings": {
         "full_width": true,
@@ -915,12 +929,13 @@
     "53_Rb3MJd",
     "media_with_text_yCiKfD",
     "custom_html_JfHR4L",
+    "custom_html_wHjCMG",
     "related_products_VLHTa6",
+    "26_WXUTpa",
     "testimonials_keBKgy",
     "37_e6aRrP",
     "ss_scrolling_images_pgDAnm",
     "slideshow_79VL8M",
-    "26_MGGWhC",
     "text_with_icons_dwBAcW"
   ]
 }
