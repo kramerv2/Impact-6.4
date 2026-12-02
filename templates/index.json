@@ -222,7 +222,7 @@
           "type": "item",
           "settings": {
             "question": "Hvor lang tid tager leveringen af min bestilling?",
-            "answer": "<p>Valdrin forpligter sig til at afsende alle ordrer inden for 24–48 timer efter købsbekræftelse. Efter afsendelse leveres ordren som regel inden for <strong>6–9 hverdage</strong> (afhængigt af leveringsdestination).</p>"
+            "answer": "<p>Butik Grethe forpligter sig til at afsende alle ordrer inden for 24–48 timer efter købsbekræftelse. Efter afsendelse leveres ordren som regel inden for <strong>6–9 hverdage</strong> (afhængigt af leveringsdestination).</p>"
           }
         },
         "item_6ykAzt": {
@@ -236,7 +236,7 @@
           "type": "item",
           "settings": {
             "question": "Kan jeg annullere eller ændre min bestilling?",
-            "answer": "<p>Annullering eller ændring er mulig samme dag indtil kl. <strong>23:59</strong>. Kontakt venligst vores kundeservice via e-mail på <a><strong>contact@elvaognomi.dk</strong></a>. Efter denne frist kan vi desværre ikke garantere annullering eller ændring af din bestilling.</p>"
+            "answer": "<p>Annullering eller ændring er mulig samme dag indtil kl. <strong>23:59</strong>. Kontakt venligst vores kundeservice via e-mail på <strong>contact@butikgrethe.dk</strong>. Efter denne frist kan vi desværre ikke garantere annullering eller ændring af din bestilling.</p>"
           }
         },
         "item_AAVnjj": {
@@ -298,7 +298,7 @@
         "arrow_color": "#757575",
         "arrow_border_color": "#6c584c",
         "answer_color": "#757575",
-        "background_color": "#f0f3f4",
+        "background_color": "#FFFFFF",
         "background_gradient": "",
         "border_color": "#000000",
         "margin_top": 16,
