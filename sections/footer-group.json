@@ -14,6 +14,14 @@
     "footer": {
       "type": "footer",
       "blocks": {
+        "text_cFYmxM": {
+          "type": "text",
+          "settings": {
+            "title": "Vores historie",
+            "content": "<p><strong>Butik Grethe</strong> er skabt ud fra Grethes passion – en ambitiøs kvinde med en kærlighed til mode, der får kvinder til at føle sig smukke og selvsikre.</p><p>Hver kollektion er nøje udvalgt med fokus på <strong>kvalitet, flatterende pasformer og komfort i hverdagen</strong>. Ingen flygtige trends, men tidløs mode, der får dig til at føle dig smuk, elegant og selvsikker – uanset alder.</p><p>★★★★★ <strong>(12.000+ tilfredse kunder)</strong></p>",
+            "enable_follow_on_shop": false
+          }
+        },
         "links": {
           "type": "links",
           "disabled": true,
@@ -41,6 +49,7 @@
         }
       },
       "block_order": [
+        "text_cFYmxM",
         "links",
         "links_L4R9qx",
         "text_nhchfD"
