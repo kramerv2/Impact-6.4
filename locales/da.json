@@ -303,7 +303,15 @@
     }
   },
   "cart": {
-    "grethe_tracker": {"start":"Tilføj 2 varer, spar 15 % ekstra!","next_15":"Tilføj én mere, spar 15 % ekstra!","next_20":"Tilføj én mere, spar 20 % ekstra!","next_25":"Tilføj én mere, spar 25 % ekstra!","complete":"Du har låst op for 25 % ekstra rabat!","tier":"{{ percentage }} % rabat","earned":"Opnået"},
+    "grethe_tracker": {
+      "start": "Tilføj 2 varer, spar 15 % ekstra!",
+      "next_15": "Tilføj én mere, spar 15 % ekstra!",
+      "next_20": "Tilføj én mere, spar 20 % ekstra!",
+      "next_25": "Tilføj én mere, spar 25 % ekstra!",
+      "complete": "Du har låst op for 25 % ekstra rabat!",
+      "tier": "{{ percentage }} % rabat",
+      "earned": "Opnået"
+    },
     "general": {
       "title": "Indkøbskurv",
       "empty": "Din indkøbskurv er tom",
@@ -436,6 +444,9 @@
       },
       "alternative_payment_method_banner": {
         "or": "ⓘ Kun få tilbage! Gennemfør din ordre nu."
+      },
+      "marketing": {
+        "accept_marketing_checkbox_label": "Ja tak, send mig personlige rabatter og eksklusive tilbud."
       }
     }
   }
