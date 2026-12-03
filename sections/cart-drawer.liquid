@@ -19,22 +19,8 @@
     </div>
   {%- else -%}
     <div class="cart-drawer__inner">
-      <div class="cart-drawer__top">
-        <div class="h-stack items-center justify-between">
-          <div class="h-stack grow gap-2 sm:gap-2.5">
-            <p class="h5">{{- 'cart.general.title' | t -}}</p>
-            <cart-count class="count-bubble count-bubble--md">{{ cart.item_count }}</cart-count>
-          </div>
-
-          <button type="button" is="close-button" class="drawer__close-icon">
-            <span class="sr-only">{{ 'general.accessibility.close' | t }}</span>
-            {%- render 'icon' with 'close' -%}
-          </button>
-        </div>
-
-        {%- if settings.cart_show_free_shipping_threshold -%}
-          {%- render 'free-shipping-bar' -%}
-        {%- endif -%}
+      <div class="cart-drawer__top grethe-cart-top">
+        {%- render "grethe-cart-tracker" -%}
       </div>
 
       <div class="v-stack gap-6 sm:gap-8">

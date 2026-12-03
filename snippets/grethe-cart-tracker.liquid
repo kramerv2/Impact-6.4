@@ -1,0 +1,63 @@
+{%- liquid
+  assign eligible_handles = 'frontpage,kunstneriske-jakker,laederjakker,blide-blomster,efterarsjakker,denimjakker,sherpa-jakker,jakker-frakker' | split: ','
+  assign eligible_count = 0
+  for item in cart.items
+    for item_collection in item.product.collections
+      if eligible_handles contains item_collection.handle
+        assign eligible_count = eligible_count | plus: item.quantity
+        break
+      endif
+    endfor
+  endfor
+  assign progress = 0
+  if eligible_count >= 4
+    assign progress = 100
+    assign next_message = 'cart.grethe_tracker.complete' | t
+  elsif eligible_count == 3
+    assign progress = 50
+    assign next_message = 'cart.grethe_tracker.next_25' | t
+  elsif eligible_count == 2
+    assign progress = 17
+    assign next_message = 'cart.grethe_tracker.next_20' | t
+  elsif eligible_count == 1
+    assign next_message = 'cart.grethe_tracker.next_15' | t
+  else
+    assign next_message = 'cart.grethe_tracker.start' | t
+  endif
+-%}
+<style>
+  #cart-drawer .grethe-cart-heading { position: relative; display: grid; grid-template-columns: 40px minmax(0,1fr) 40px; align-items: center; min-height: 40px; margin: 0; color: #000; }
+  #cart-drawer .grethe-cart-heading p { grid-column: 2; text-align: center; margin: 0; font-size: 12px; font-weight: 600; line-height: 1.4; }
+  #cart-drawer .grethe-cart-close { grid-column: 3; display: grid; place-items: center; width: 40px; height: 40px; color: #000; background: transparent; border: 0; padding: 0; cursor: pointer; }
+  #cart-drawer .grethe-cart-close svg { width: 10px; height: 10px; }
+  #cart-drawer .grethe-cart-tracker { background: #f6f6f6; border-block: 1px solid #e7e7e7; padding: 7px 14px 12px; color: #000; }
+  #cart-drawer .grethe-cart-rail { height: 6px; background: #dedede; border-radius: 20px; overflow: hidden; }
+  #cart-drawer .grethe-cart-fill { height: 100%; background: #27834b; border-radius: 20px; }
+  #cart-drawer .grethe-cart-milestones { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin-top: 8px; list-style: none; padding: 0; }
+  #cart-drawer .grethe-cart-milestone { display: grid; justify-items: center; gap: 4px; color: #686868; font-size: 10px; line-height: 1.4; text-align: center; }
+  #cart-drawer .grethe-cart-dot { box-sizing: border-box; display: grid; place-items: center; width: 11px; height: 11px; border: 2px solid #9ca3a0; border-radius: 50%; }
+  #cart-drawer .grethe-cart-milestone.is-earned { color: #216d3e; font-weight: 600; }
+  #cart-drawer .grethe-cart-milestone.is-earned .grethe-cart-dot { border-color: #27834b; }
+  #cart-drawer .grethe-cart-milestone.is-earned .grethe-cart-dot::after { content: ''; width: 5px; height: 5px; border-radius: 50%; background: #27834b; }
+  #cart-drawer .grethe-cart-top { gap: 0; }
+</style>
+<div class="grethe-cart-heading">
+  <p>{{ next_message | escape }}</p>
+  <button type="button" is="close-button" class="grethe-cart-close" aria-label="{{ 'general.accessibility.close' | t | escape }}">
+    {%- render 'icon' with 'close' -%}
+  </button>
+</div>
+<div class="grethe-cart-tracker">
+  <div class="grethe-cart-rail" aria-hidden="true">
+    <div class="grethe-cart-fill" style="width: {{ progress }}%;"></div>
+  </div>
+  <ul class="grethe-cart-milestones" role="list">
+    {%- for threshold in (2..4) -%}
+      {%- assign percentage = threshold | times: 5 | plus: 5 -%}
+      <li class="grethe-cart-milestone{% if eligible_count >= threshold %} is-earned{% endif %}">
+        <span class="grethe-cart-dot" aria-hidden="true"></span>
+        <span>{{ 'cart.grethe_tracker.tier' | t: percentage: percentage }}{% if eligible_count >= threshold %}<span class="sr-only"> — {{ 'cart.grethe_tracker.earned' | t }}</span>{% endif %}</span>
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>
