@@ -347,6 +347,7 @@
         "item_6BDYPJ",
         "item_x6MCeD"
       ],
+      "disabled": true,
       "name": "SS - FAQ #9",
       "settings": {
         "body_gap": 30,
@@ -929,9 +930,9 @@
     "53_Rb3MJd",
     "media_with_text_yCiKfD",
     "custom_html_JfHR4L",
-    "custom_html_wHjCMG",
     "related_products_VLHTa6",
     "26_WXUTpa",
+    "custom_html_wHjCMG",
     "testimonials_keBKgy",
     "37_e6aRrP",
     "ss_scrolling_images_pgDAnm",
