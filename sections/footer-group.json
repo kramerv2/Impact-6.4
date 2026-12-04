@@ -22,6 +22,14 @@
             "enable_follow_on_shop": false
           }
         },
+        "links_xXrTkT": {
+          "type": "links",
+          "settings": {
+            "menu": "footer",
+            "show_menu_title": true,
+            "menu_title": ""
+          }
+        },
         "links_L4R9qx": {
           "type": "links",
           "disabled": true,
@@ -43,6 +51,7 @@
       },
       "block_order": [
         "text_nhchfD",
+        "links_xXrTkT",
         "links_L4R9qx",
         "newsletter_TYgkAH"
       ],
