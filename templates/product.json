@@ -450,7 +450,7 @@
           "type": "item",
           "settings": {
             "question": "Welche Zahlungsmethoden werden akzeptiert?",
-            "answer": "<p>Sie können zwischen folgenden Zahlungsmethoden wählen: <strong>Kredit- und Debitkarte (Visa, Mastercard, American Express), Google Pay und Apple Pay.</strong></p>"
+            "answer": "<p>Sie können zwischen folgenden Zahlungsmethoden wählen: <strong>Kredit- und Debitkarte (Visa, Mastercard, American Express), Google Pay, &nbsp;Apple Pay und TWINT.</strong></p>"
           }
         }
       },
