@@ -14,6 +14,14 @@
     "footer": {
       "type": "footer",
       "blocks": {
+        "text_Tcaxq4": {
+          "type": "text",
+          "settings": {
+            "title": "Unsere Geschichte",
+            "content": "<p><strong>Boutique Elvera</strong> entstand aus Elveras Leidenschaft – einer ambitionierten Frau mit einer Liebe zur Mode, die Frauen dabei unterstützt, sich schön und selbstbewusst zu fühlen.</p><p>Jede Kollektion wird sorgfältig ausgewählt, mit besonderem Augenmerk auf <strong>Qualität, schmeichelhafte Passformen und Komfort im Alltag</strong>. Keine kurzlebigen Trends, sondern zeitlose Mode, in der du dich schön, elegant und selbstbewusst fühlst – unabhängig von deinem Alter.</p><p>★★★★★ <strong>(12.000+ zufriedene Kundinnen)</strong></p>",
+            "enable_follow_on_shop": false
+          }
+        },
         "text_nhchfD": {
           "type": "text",
           "settings": {
@@ -50,6 +58,7 @@
         }
       },
       "block_order": [
+        "text_Tcaxq4",
         "text_nhchfD",
         "links_xXrTkT",
         "links_L4R9qx",
