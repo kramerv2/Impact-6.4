@@ -23,6 +23,7 @@
         },
         "message_hjBBBN": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "15 % RABATT AB 2 ARTIKELN",
             "url": ""
