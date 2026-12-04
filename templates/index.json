@@ -57,8 +57,8 @@
         "heading_mbHjnc": {
           "type": "heading",
           "settings": {
-            "text": "Willkommen bei Greta & Klara",
-            "heading_tag": "h3",
+            "text": "Seit mehr als 10 Jahren teile ich meine Leidenschaft für Mode.",
+            "heading_tag": "h4",
             "text_color": "#c5a059",
             "gradient": ""
           }
@@ -66,7 +66,7 @@
         "richtext_m7LiPk": {
           "type": "richtext",
           "settings": {
-            "content": "<p>Seit 1999 verfolgen wir bei Elvera ein gemeinsames Ziel: Jede Frau soll sich in ihrer Kleidung schön, wohl und selbstbewusst fühlen.</p><p>Zum Jahresende laden wir Sie herzlich zu unserem grossen Dezember-Ausverkauf ein: Auf viele Ihrer Lieblingsstücke aus unseren aktuellen Kollektionen profitieren Sie von bis zu 70 % Rabatt. Ob ein festliches Outfit für die Festtage, ein wärmender Winterfavorit oder ein Geschenk für sich selbst: Jetzt ist der perfekte Moment, Neues zu entdecken.</p><p>Von Herzen möchten wir uns für Ihre jahrelange Treue und Unterstützung bedanken. Das bedeutet uns unglaublich viel.</p><p>Mit herzlichen Grüssen<br/><br/>Elvera</p>"
+            "content": "<p>Mein Name ist <strong>Elvera</strong>, und seit <strong>mehr als 10 Jahren</strong> helfe ich Frauen dabei, sich durch zeitlose Mode stilvoll und selbstbewusst zu fühlen. Jede Kollektion wird von mir persönlich und sorgfältig ausgewählt – mit besonderem Augenmerk auf Qualität, Passform und Komfort.</p>"
           }
         }
       },
