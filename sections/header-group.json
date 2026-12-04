@@ -16,6 +16,7 @@
       "blocks": {
         "message": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "30 DAGES PENGE-TILBAGE GARANTI",
             "url": ""
@@ -23,6 +24,7 @@
         },
         "message_hjBBBN": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "4,7/5 BASERET PÅ (1100+ ANMELDELSER)",
             "url": ""
@@ -31,7 +33,7 @@
         "message_aMAeLe": {
           "type": "message",
           "settings": {
-            "text": "15% RABAT VED KØB AF 2 STK.",
+            "text": "DECEMBERUDSALG – SLUTTER I AFTEN | SPAR OP TIL 70 %",
             "url": ""
           }
         }
